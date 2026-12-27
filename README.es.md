@@ -33,8 +33,10 @@ Trabajo con agentes de IA y me hago responsable del diseño, las pruebas y el re
 
 <p align="center">
   <a href="https://academigo-app.netlify.app/"><img src="assets/badges/academigo.svg" height="32" alt="Demo de AcademiGO"></a>
-  <a href="https://www.instagram.com/xyz.vizium/"><img src="assets/badges/instagram.svg" height="32" alt="Instagram"></a>
-  <a href="https://www.facebook.com/1527044960494644"><img src="assets/badges/facebook.svg" height="32" alt="Facebook"></a>
+  <a href="https://www.linkedin.com/in/deyson-loro%C3%B1a-huaraca-2b8566378/"><img src="assets/badges/linkedin.svg" height="32" alt="LinkedIn"></a>
+  <a href="mailto:deyson.lorona25@gmail.com"><img src="assets/badges/gmail.svg" height="32" alt="Gmail"></a>
+  <a href="https://www.instagram.com/deyson.ln/"><img src="assets/badges/instagram.svg" height="32" alt="Instagram"></a>
+  <a href="https://www.facebook.com/deyson.loronahuaraca/"><img src="assets/badges/facebook.svg" height="32" alt="Facebook"></a>
 </p>
 
 <h2 align="center">💻 Tecnologías</h2>
@@ -63,6 +65,8 @@ Trabajo con agentes de IA y me hago responsable del diseño, las pruebas y el re
   <img src="assets/icons/sqlite.svg" width="44" height="44" alt="SQLite" title="SQLite">
 </p>
 <p align="center">
+  <img src="assets/icons/android.svg" width="44" height="44" alt="Android" title="Android">
+  <img src="assets/icons/capacitor.svg" width="44" height="44" alt="Capacitor" title="Capacitor">
   <img src="assets/icons/n8n.svg" width="44" height="44" alt="n8n" title="n8n">
   <img src="assets/icons/ollama.svg" width="44" height="44" alt="Ollama" title="Ollama">
   <img src="assets/icons/docker.svg" width="44" height="44" alt="Docker" title="Docker">
@@ -116,6 +120,14 @@ Asistente de voz en español para Windows. Todo funciona dentro de una laptop de
 <h3><a href="https://github.com/DeysonLH/mediturno">MediTurno</a></h3>
 Sistema de escritorio para un consultorio médico: citas, turnos y facturación sobre una base MySQL normalizada.<br><br>
 <code>Java</code> <code>Swing</code> <code>MySQL</code> <code>DAO</code> <code>Streams</code>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/DeysonLH/ruta-27"><img src="assets/cumbre-es.jpg" width="100%" alt="Cumbre"></a>
+<h3><a href="https://github.com/DeysonLH/ruta-27">Cumbre</a></h3>
+App de Android que une finanzas personales y un horario diario con temporizador de enfoque. Registra gastos y metas de ahorro, corre el día si empiezas tarde y funciona sin internet. <a href="https://github.com/DeysonLH/ruta-27/raw/descargas/Cumbre.apk">Descargar el APK</a><br><br>
+<code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
 </td>
 </tr>
 </table>
