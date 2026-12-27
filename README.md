@@ -1,10 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Deyson Loroña · Software & Automation · Lima, Peru">
+  <img src="assets/banner.svg" width="100%" alt="Pixel art of a cat with a cap sitting under the moon">
 </p>
 
-<h1 align="center">Hi 👋, I'm Deyson</h1>
-
-<p align="center"><b>Software Engineering Student</b></p>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/hello-en-dark.svg"><img src="assets/titles/hello-en-light.svg" alt="Hi, I'm Deyson"></picture></h1>
 
 <p align="center">
   <picture>
@@ -15,7 +13,7 @@
 
 <p align="center"><a href="README.es.md">Leer en español</a></p>
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/about-en-dark.svg"><img src="assets/titles/about-en-light.svg" alt="About Me"></picture></h2>
 
 <img align="right" width="40%" src="assets/pixel-cat.svg" alt="Pixel art cat with a cap and a black T-shirt coding at night">
 
@@ -29,17 +27,17 @@ I work with AI coding agents and take responsibility for the design, the testing
 
 <br clear="both">
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/connect-en-dark.svg"><img src="assets/titles/connect-en-light.svg" alt="Connect"></picture></h2>
 
 <p align="center">
-  <a href="https://academigo-app.netlify.app/"><img src="assets/badges/academigo.svg" height="32" alt="AcademiGO live demo"></a>
-  <a href="https://www.linkedin.com/in/deyson-loro%C3%B1a-huaraca-2b8566378/"><img src="assets/badges/linkedin.svg" height="32" alt="LinkedIn"></a>
-  <a href="mailto:deyson.lorona25@gmail.com"><img src="assets/badges/gmail.svg" height="32" alt="Gmail"></a>
-  <a href="https://www.instagram.com/deyson.ln/"><img src="assets/badges/instagram.svg" height="32" alt="Instagram"></a>
-  <a href="https://www.facebook.com/deyson.loronahuaraca/"><img src="assets/badges/facebook.svg" height="32" alt="Facebook"></a>
+  <a href="https://academigo-app.netlify.app/"><img src="assets/badges/academigo.svg" height="40" alt="AcademiGO live demo"></a>
+  <a href="https://www.linkedin.com/in/deyson-loro%C3%B1a-huaraca-2b8566378/"><img src="assets/badges/linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="mailto:deyson.lorona25@gmail.com"><img src="assets/badges/gmail.svg" height="40" alt="Gmail"></a>
+  <a href="https://www.instagram.com/deyson.ln/"><img src="assets/badges/instagram.svg" height="40" alt="Instagram"></a>
+  <a href="https://www.facebook.com/deyson.loronahuaraca/"><img src="assets/badges/facebook.svg" height="40" alt="Facebook"></a>
 </p>
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/stack-en-dark.svg"><img src="assets/titles/stack-en-light.svg" alt="Tech Stack"></picture></h2>
 
 <p align="center">
   <img src="assets/icons/html5.svg" width="44" height="44" alt="HTML5" title="HTML5">
@@ -77,7 +75,7 @@ I work with AI coding agents and take responsibility for the design, the testing
   <img src="assets/icons/playwright.svg" width="44" height="44" alt="Playwright" title="Playwright">
 </p>
 
-<h2 align="center">🗂️ Featured Projects</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/projects-en-dark.svg"><img src="assets/titles/projects-en-light.svg" alt="Featured Projects"></picture></h2>
 
 <table>
 <tr>
@@ -132,7 +130,7 @@ Android app that joins personal finance and a daily schedule with a focus timer.
 </tr>
 </table>
 
-<h2 align="center">📊 GitHub Stats</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/stats-en-dark.svg"><img src="assets/titles/stats-en-light.svg" alt="GitHub Stats"></picture></h2>
 
 <p align="center">
   <img src="assets/cards/stats.svg" alt="Contributions, current streak and longest streak"></p>
@@ -141,14 +139,10 @@ Android app that joins personal finance and a daily schedule with a focus timer.
   <img src="assets/cards/languages.svg" alt="Languages in my public repositories">
 </p>
 
-<h2 align="center">📈 Activity Graph</h2>
-
-<p align="center"><img src="assets/cards/activity.svg" alt="Contributions per day over the last 31 days"></p>
-
-<h2 align="center">🐈 Commit Activity</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/commits-en-dark.svg"><img src="assets/titles/commits-en-light.svg" alt="Commit Activity"></picture></h2>
 
 <p align="center"><img src="assets/cards/cat-run.svg" alt="A pixel cat eats my contributions"></p>
 
-<h2 align="center">⌘ Philosophy</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/philosophy-en-dark.svg"><img src="assets/titles/philosophy-en-light.svg" alt="Philosophy"></picture></h2>
 
-<p align="center"><i>Automate the boring part. Double-check the important part.</i></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/quote-en-dark.svg"><img src="assets/titles/quote-en-light.svg" alt="Automate the boring part. Double-check the important part."></picture></p>

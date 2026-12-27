@@ -1,10 +1,8 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Deyson Loroña · Software & Automation · Lima, Peru">
+  <img src="assets/banner.svg" width="100%" alt="Gato en pixel art con gorra, sentado bajo la luna">
 </p>
 
-<h1 align="center">Hola 👋, soy Deyson</h1>
-
-<p align="center"><b>Estudiante de Ingeniería de Software</b></p>
+<h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/hello-es-dark.svg"><img src="assets/titles/hello-es-light.svg" alt="Hola, soy Deyson"></picture></h1>
 
 <p align="center">
   <picture>
@@ -15,7 +13,7 @@
 
 <p align="center"><a href="README.md">Read in English</a></p>
 
-<h2 align="center">🚀 Sobre mí</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/about-es-dark.svg"><img src="assets/titles/about-es-light.svg" alt="Sobre mí"></picture></h2>
 
 <img align="right" width="40%" src="assets/pixel-cat.svg" alt="Gato en pixel art con gorra y polo negro programando de noche">
 
@@ -29,17 +27,17 @@ Trabajo con agentes de IA y me hago responsable del diseño, las pruebas y el re
 
 <br clear="both">
 
-<h2 align="center">🤝 Contacto</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/connect-es-dark.svg"><img src="assets/titles/connect-es-light.svg" alt="Contacto"></picture></h2>
 
 <p align="center">
-  <a href="https://academigo-app.netlify.app/"><img src="assets/badges/academigo.svg" height="32" alt="Demo de AcademiGO"></a>
-  <a href="https://www.linkedin.com/in/deyson-loro%C3%B1a-huaraca-2b8566378/"><img src="assets/badges/linkedin.svg" height="32" alt="LinkedIn"></a>
-  <a href="mailto:deyson.lorona25@gmail.com"><img src="assets/badges/gmail.svg" height="32" alt="Gmail"></a>
-  <a href="https://www.instagram.com/deyson.ln/"><img src="assets/badges/instagram.svg" height="32" alt="Instagram"></a>
-  <a href="https://www.facebook.com/deyson.loronahuaraca/"><img src="assets/badges/facebook.svg" height="32" alt="Facebook"></a>
+  <a href="https://academigo-app.netlify.app/"><img src="assets/badges/academigo.svg" height="40" alt="Demo de AcademiGO"></a>
+  <a href="https://www.linkedin.com/in/deyson-loro%C3%B1a-huaraca-2b8566378/"><img src="assets/badges/linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="mailto:deyson.lorona25@gmail.com"><img src="assets/badges/gmail.svg" height="40" alt="Gmail"></a>
+  <a href="https://www.instagram.com/deyson.ln/"><img src="assets/badges/instagram.svg" height="40" alt="Instagram"></a>
+  <a href="https://www.facebook.com/deyson.loronahuaraca/"><img src="assets/badges/facebook.svg" height="40" alt="Facebook"></a>
 </p>
 
-<h2 align="center">💻 Tecnologías</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/stack-es-dark.svg"><img src="assets/titles/stack-es-light.svg" alt="Tecnologías"></picture></h2>
 
 <p align="center">
   <img src="assets/icons/html5.svg" width="44" height="44" alt="HTML5" title="HTML5">
@@ -77,7 +75,7 @@ Trabajo con agentes de IA y me hago responsable del diseño, las pruebas y el re
   <img src="assets/icons/playwright.svg" width="44" height="44" alt="Playwright" title="Playwright">
 </p>
 
-<h2 align="center">🗂️ Proyectos destacados</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/projects-es-dark.svg"><img src="assets/titles/projects-es-light.svg" alt="Proyectos destacados"></picture></h2>
 
 <table>
 <tr>
@@ -132,7 +130,7 @@ App de Android que une finanzas personales y un horario diario con temporizador 
 </tr>
 </table>
 
-<h2 align="center">📊 Estadísticas de GitHub</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/stats-es-dark.svg"><img src="assets/titles/stats-es-light.svg" alt="Estadísticas de GitHub"></picture></h2>
 
 <p align="center">
   <img src="assets/cards/stats.svg" alt="Contribuciones, racha actual y racha más larga"></p>
@@ -141,14 +139,10 @@ App de Android que une finanzas personales y un horario diario con temporizador 
   <img src="assets/cards/languages.svg" alt="Lenguajes de mis repositorios públicos">
 </p>
 
-<h2 align="center">📈 Gráfico de actividad</h2>
-
-<p align="center"><img src="assets/cards/activity.svg" alt="Contribuciones por día en los últimos 31 días"></p>
-
-<h2 align="center">🐈 Actividad de commits</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/commits-es-dark.svg"><img src="assets/titles/commits-es-light.svg" alt="Actividad de commits"></picture></h2>
 
 <p align="center"><img src="assets/cards/cat-run.svg" alt="Un gato en pixel art se come mis contribuciones"></p>
 
-<h2 align="center">⌘ Filosofía</h2>
+<h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/philosophy-es-dark.svg"><img src="assets/titles/philosophy-es-light.svg" alt="Filosofía"></picture></h2>
 
-<p align="center"><i>Automatiza lo aburrido. Revisa dos veces lo importante.</i></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/quote-es-dark.svg"><img src="assets/titles/quote-es-light.svg" alt="Automatiza lo aburrido. Revisa dos veces lo importante."></picture></p>
