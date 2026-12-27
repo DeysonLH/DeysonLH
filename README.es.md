@@ -4,7 +4,7 @@
 
 <h1 align="center">Hola 👋, soy Deyson</h1>
 
-<p align="center"><b>Estudiante de Ingeniería de Software y creador de automatizaciones</b></p>
+<p align="center"><b>Estudiante de Ingeniería de Software</b></p>
 
 <p align="center">
   <picture>
@@ -19,9 +19,9 @@
 
 <img align="right" width="33%" src="assets/pixel-cat.svg" alt="Gato con gorra en pixel art escribiendo en una laptop">
 
-Estudio Ingeniería de Software en Lima, Perú, y soy todo el personal de VIZIUM Software: diseño, código, pruebas y soporte. Las reuniones de equipo son muy rápidas.
+Estudio Ingeniería de Software en Lima, Perú. También estoy haciendo crecer VIZIUM, un proyecto de software que recién empieza, y aprendo mucho en el camino.
 
-Creo sistemas para clínicas, hoteles, talleres y academias deportivas. Algunos viven en la web. Otros funcionan en una sola computadora, sin nada de internet.
+Casi todo lo que hago parte de un problema cotidiano: la agenda de una clínica, la recepción de un hotel, las órdenes de un taller o mis propios gastos.
 
 Mis días van así: encontrar la tarea aburrida → automatizarla → romperla → arreglarla → probarla otra vez, por si acaso.
 
@@ -82,13 +82,13 @@ Trabajo con agentes de IA y me hago responsable del diseño, las pruebas y el re
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DeysonLH/vizium-dental-assistant"><img src="assets/dental.png" alt="VIZIUM Assistant · Dental"></a>
+<a href="https://github.com/DeysonLH/vizium-dental-assistant"><img src="assets/dental.webp" alt="VIZIUM Assistant · Dental"></a>
 <h3><a href="https://github.com/DeysonLH/vizium-dental-assistant">VIZIUM Assistant · Dental</a></h3>
 Asistente por voz y texto para clínicas dentales. Agenda citas, controla cobros e inventario y ejecuta flujos de n8n; las acciones sensibles las aprueba una persona.<br><br>
 <code>Next.js</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>n8n</code> <code>Whisper</code> <code>Ollama</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DeysonLH/academigo-showcase"><img src="assets/academigo.png" alt="AcademiGO"></a>
+<a href="https://github.com/DeysonLH/academigo-showcase"><img src="assets/academigo.webp" alt="AcademiGO"></a>
 <h3><a href="https://github.com/DeysonLH/academigo-showcase">AcademiGO</a></h3>
 Plataforma para academias deportivas: alumnos, horarios, asistencia con QR y mensualidades. Cada academia ve solo sus datos.<br><br>
 <code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>Row Level Security</code> <code>PWA</code>
@@ -96,13 +96,13 @@ Plataforma para academias deportivas: alumnos, horarios, asistencia con QR y men
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DeysonLH/hotel-os-showcase"><img src="assets/hotel-os.png" alt="Hotel OS"></a>
+<a href="https://github.com/DeysonLH/hotel-os-showcase"><img src="assets/hotel-os.webp" alt="Hotel OS"></a>
 <h3><a href="https://github.com/DeysonLH/hotel-os-showcase">Hotel OS</a></h3>
 Aplicación de Windows para operar un hotel pequeño sin internet: reservas, recepción, limpieza, caja y reportes.<br><br>
 <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DeysonLH/taller-basic-showcase"><img src="assets/taller-basic.png" alt="Taller Basic"></a>
+<a href="https://github.com/DeysonLH/taller-basic-showcase"><img src="assets/taller-basic.webp" alt="Taller Basic"></a>
 <h3><a href="https://github.com/DeysonLH/taller-basic-showcase">Taller Basic</a></h3>
 Órdenes de trabajo para talleres mecánicos sin internet, con PDF, cierre diario y respaldos automáticos.<br><br>
 <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code>
@@ -110,13 +110,13 @@ Aplicación de Windows para operar un hotel pequeño sin internet: reservas, rec
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DeysonLH/voz-local"><img src="assets/voz-local.png" alt="Voz Local"></a>
+<a href="https://github.com/DeysonLH/voz-local"><img src="assets/voz-local.webp" alt="Voz Local"></a>
 <h3><a href="https://github.com/DeysonLH/voz-local">Voz Local</a></h3>
 Asistente de voz en español para Windows. Todo funciona dentro de una laptop de 8 GB, sin la nube.<br><br>
 <code>C#</code> <code>.NET 10</code> <code>WPF</code> <code>whisper.cpp</code> <code>llama.cpp</code> <code>ONNX</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/DeysonLH/mediturno"><img src="assets/mediturno.png" alt="MediTurno"></a>
+<a href="https://github.com/DeysonLH/mediturno"><img src="assets/mediturno.webp" alt="MediTurno"></a>
 <h3><a href="https://github.com/DeysonLH/mediturno">MediTurno</a></h3>
 Sistema de escritorio para un consultorio médico: citas, turnos y facturación sobre una base MySQL normalizada.<br><br>
 <code>Java</code> <code>Swing</code> <code>MySQL</code> <code>DAO</code> <code>Streams</code>
@@ -124,7 +124,7 @@ Sistema de escritorio para un consultorio médico: citas, turnos y facturación 
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://github.com/DeysonLH/ruta-27"><img src="assets/cumbre-es.jpg" width="100%" alt="Cumbre"></a>
+<a href="https://github.com/DeysonLH/ruta-27"><img src="assets/cumbre-es.webp" width="100%" alt="Cumbre"></a>
 <h3><a href="https://github.com/DeysonLH/ruta-27">Cumbre</a></h3>
 App de Android que une finanzas personales y un horario diario con temporizador de enfoque. Registra gastos y metas de ahorro, corre el día si empiezas tarde y funciona sin internet. <a href="https://github.com/DeysonLH/ruta-27/raw/descargas/Cumbre.apk">Descargar el APK</a><br><br>
 <code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
