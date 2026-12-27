@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Pixel art of a cat with a cap sitting under the moon">
+  <img src="assets/banner.svg" width="100%" alt="The moon between curly braces, over mountains made of lines of code">
 </p>
 
 <h1 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/hello-en-dark.svg"><img src="assets/titles/hello-en-light.svg" alt="Hi, I'm Deyson"></picture></h1>
@@ -15,7 +15,7 @@
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/about-en-dark.svg"><img src="assets/titles/about-en-light.svg" alt="About Me"></picture></h2>
 
-<img align="right" width="40%" src="assets/pixel-cat.svg" alt="Pixel art cat with a cap and a black T-shirt coding at night">
+<img align="right" width="36%" src="assets/pixel-cat.svg" alt="Pixel art cat with a cap, writing code">
 
 I'm a Software Engineering student from Lima, Peru. I'm also growing VIZIUM, a software project I've only just started, and learning a lot along the way.
 
@@ -30,49 +30,38 @@ I work with AI coding agents and take responsibility for the design, the testing
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/connect-en-dark.svg"><img src="assets/titles/connect-en-light.svg" alt="Connect"></picture></h2>
 
 <p align="center">
-  <a href="https://academigo-app.netlify.app/"><img src="assets/badges/academigo.svg" height="40" alt="AcademiGO live demo"></a>
-  <a href="https://www.linkedin.com/in/deyson-loro%C3%B1a-huaraca-2b8566378/"><img src="assets/badges/linkedin.svg" height="40" alt="LinkedIn"></a>
-  <a href="mailto:deyson.lorona25@gmail.com"><img src="assets/badges/gmail.svg" height="40" alt="Gmail"></a>
-  <a href="https://www.instagram.com/deyson.ln/"><img src="assets/badges/instagram.svg" height="40" alt="Instagram"></a>
-  <a href="https://www.facebook.com/deyson.loronahuaraca/"><img src="assets/badges/facebook.svg" height="40" alt="Facebook"></a>
+  <a href="https://academigo-app.netlify.app/"><img src="assets/badges/academigo.svg" height="30" alt="AcademiGO live demo"></a>
+  <a href="https://www.linkedin.com/in/deyson-loro%C3%B1a-huaraca-2b8566378/"><img src="assets/badges/linkedin.svg" height="30" alt="LinkedIn"></a>
+  <a href="mailto:deyson.lorona25@gmail.com"><img src="assets/badges/gmail.svg" height="30" alt="Gmail"></a>
+  <a href="https://www.instagram.com/deyson.ln/"><img src="assets/badges/instagram.svg" height="30" alt="Instagram"></a>
+  <a href="https://www.facebook.com/deyson.loronahuaraca/"><img src="assets/badges/facebook.svg" height="30" alt="Facebook"></a>
 </p>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/stack-en-dark.svg"><img src="assets/titles/stack-en-light.svg" alt="Tech Stack"></picture></h2>
 
 <p align="center">
-  <img src="assets/icons/html5.svg" width="44" height="44" alt="HTML5" title="HTML5">
-  <img src="assets/icons/css3.svg" width="44" height="44" alt="CSS3" title="CSS3">
-  <img src="assets/icons/javascript.svg" width="44" height="44" alt="JavaScript" title="JavaScript">
-  <img src="assets/icons/typescript.svg" width="44" height="44" alt="TypeScript" title="TypeScript">
-  <img src="assets/icons/react.svg" width="44" height="44" alt="React" title="React">
-  <img src="assets/icons/nextjs.svg" width="44" height="44" alt="Next.js" title="Next.js">
-  <img src="assets/icons/tailwindcss.svg" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS">
-  <img src="assets/icons/vite.svg" width="44" height="44" alt="Vite" title="Vite">
-  <img src="assets/icons/nodejs.svg" width="44" height="44" alt="Node.js" title="Node.js">
+  <img src="assets/icons/html5.svg" width="36" height="36" alt="HTML5" title="HTML5">
+  <img src="assets/icons/css3.svg" width="36" height="36" alt="CSS3" title="CSS3">
+  <img src="assets/icons/javascript.svg" width="36" height="36" alt="JavaScript" title="JavaScript">
+  <img src="assets/icons/typescript.svg" width="36" height="36" alt="TypeScript" title="TypeScript">
+  <img src="assets/icons/react.svg" width="36" height="36" alt="React" title="React">
+  <img src="assets/icons/nextjs.svg" width="36" height="36" alt="Next.js" title="Next.js">
+  <img src="assets/icons/tailwindcss.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS">
+  <img src="assets/icons/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js">
+  <img src="assets/icons/python.svg" width="36" height="36" alt="Python" title="Python">
+  <img src="assets/icons/java.svg" width="36" height="36" alt="Java" title="Java">
 </p>
 <p align="center">
-  <img src="assets/icons/python.svg" width="44" height="44" alt="Python" title="Python">
-  <img src="assets/icons/java.svg" width="44" height="44" alt="Java" title="Java">
-  <img src="assets/icons/csharp.svg" width="44" height="44" alt="C#" title="C#">
-  <img src="assets/icons/dotnet.svg" width="44" height="44" alt=".NET" title=".NET">
-  <img src="assets/icons/rust.svg" width="44" height="44" alt="Rust" title="Rust">
-  <img src="assets/icons/tauri.svg" width="44" height="44" alt="Tauri" title="Tauri">
-  <img src="assets/icons/postgresql.svg" width="44" height="44" alt="PostgreSQL" title="PostgreSQL">
-  <img src="assets/icons/supabase.svg" width="44" height="44" alt="Supabase" title="Supabase">
-  <img src="assets/icons/mysql.svg" width="44" height="44" alt="MySQL" title="MySQL">
-  <img src="assets/icons/sqlite.svg" width="44" height="44" alt="SQLite" title="SQLite">
-</p>
-<p align="center">
-  <img src="assets/icons/android.svg" width="44" height="44" alt="Android" title="Android">
-  <img src="assets/icons/capacitor.svg" width="44" height="44" alt="Capacitor" title="Capacitor">
-  <img src="assets/icons/n8n.svg" width="44" height="44" alt="n8n" title="n8n">
-  <img src="assets/icons/ollama.svg" width="44" height="44" alt="Ollama" title="Ollama">
-  <img src="assets/icons/docker.svg" width="44" height="44" alt="Docker" title="Docker">
-  <img src="assets/icons/git.svg" width="44" height="44" alt="Git" title="Git">
-  <img src="assets/icons/vscode.svg" width="44" height="44" alt="VS Code" title="VS Code">
-  <img src="assets/icons/netlify.svg" width="44" height="44" alt="Netlify" title="Netlify">
-  <img src="assets/icons/vitest.svg" width="44" height="44" alt="Vitest" title="Vitest">
-  <img src="assets/icons/playwright.svg" width="44" height="44" alt="Playwright" title="Playwright">
+  <img src="assets/icons/sqlserver.svg" width="36" height="36" alt="SQL Server" title="SQL Server">
+  <img src="assets/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">
+  <img src="assets/icons/mysql.svg" width="36" height="36" alt="MySQL" title="MySQL">
+  <img src="assets/icons/supabase.svg" width="36" height="36" alt="Supabase" title="Supabase">
+  <img src="assets/icons/n8n.svg" width="36" height="36" alt="n8n" title="n8n">
+  <img src="assets/icons/rust.svg" width="36" height="36" alt="Rust" title="Rust">
+  <img src="assets/icons/tauri.svg" width="36" height="36" alt="Tauri" title="Tauri">
+  <img src="assets/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker">
+  <img src="assets/icons/git.svg" width="36" height="36" alt="Git" title="Git">
+  <img src="assets/icons/vscode.svg" width="36" height="36" alt="VS Code" title="VS Code">
 </p>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/projects-en-dark.svg"><img src="assets/titles/projects-en-light.svg" alt="Featured Projects"></picture></h2>
@@ -133,11 +122,7 @@ Android app that joins personal finance and a daily schedule with a focus timer.
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/stats-en-dark.svg"><img src="assets/titles/stats-en-light.svg" alt="GitHub Stats"></picture></h2>
 
 <p align="center">
-  <img src="assets/cards/stats.svg" alt="Contributions, current streak and longest streak"></p>
-
-<p align="center">
-  <img src="assets/cards/languages.svg" alt="Languages in my public repositories">
-</p>
+  <img src="assets/cards/stats.svg" alt="Contributions, streaks and languages in my public repositories"></p>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/commits-en-dark.svg"><img src="assets/titles/commits-en-light.svg" alt="Commit Activity"></picture></h2>
 
