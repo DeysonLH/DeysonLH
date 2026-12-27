@@ -17,7 +17,7 @@
 
 <h2 align="center">🚀 Sobre mí</h2>
 
-<img align="right" width="33%" src="assets/pixel-cat.svg" alt="Gato con gorra en pixel art escribiendo en una laptop">
+<img align="right" width="40%" src="assets/pixel-cat.svg" alt="Gato en pixel art con gorra y polo negro programando de noche">
 
 Estudio Ingeniería de Software en Lima, Perú. También estoy haciendo crecer VIZIUM, un proyecto de software que recién empieza, y aprendo mucho en el camino.
 

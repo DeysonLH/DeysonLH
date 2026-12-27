@@ -17,7 +17,7 @@
 
 <h2 align="center">🚀 About Me</h2>
 
-<img align="right" width="33%" src="assets/pixel-cat.svg" alt="Pixel art cat with a cap typing on a laptop">
+<img align="right" width="40%" src="assets/pixel-cat.svg" alt="Pixel art cat with a cap and a black T-shirt coding at night">
 
 I'm a Software Engineering student from Lima, Peru. I'm also growing VIZIUM, a software project I've only just started, and learning a lot along the way.
 
