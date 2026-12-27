@@ -15,7 +15,7 @@
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/about-en-dark.svg"><img src="assets/titles/about-en-light.svg" alt="About Me"></picture></h2>
 
-<img align="right" width="36%" src="assets/pixel-cat.svg" alt="Pixel art cat with a cap, writing code">
+<img align="right" width="46%" src="assets/pixel-cat.svg" alt="Pixel art cat with a cap and a coffee, writing Hello World in Java">
 
 I'm a Software Engineering student from Lima, Peru. I'm also growing VIZIUM, a software project I've only just started, and learning a lot along the way.
 

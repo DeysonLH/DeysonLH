@@ -15,7 +15,7 @@
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/about-es-dark.svg"><img src="assets/titles/about-es-light.svg" alt="Sobre mí"></picture></h2>
 
-<img align="right" width="36%" src="assets/pixel-cat.svg" alt="Gato en pixel art con gorra, escribiendo código">
+<img align="right" width="46%" src="assets/pixel-cat.svg" alt="Gato en pixel art con gorra y un café, escribiendo Hello World en Java">
 
 Estudio Ingeniería de Software en Lima, Perú. También estoy haciendo crecer VIZIUM, un proyecto de software que recién empieza, y aprendo mucho en el camino.
 
