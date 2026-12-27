@@ -50,15 +50,18 @@ Trabajo con agentes de IA y me hago responsable del diseño, las pruebas y el re
   <img src="assets/icons/nodejs.svg" width="36" height="36" alt="Node.js" title="Node.js">
   <img src="assets/icons/python.svg" width="36" height="36" alt="Python" title="Python">
   <img src="assets/icons/java.svg" width="36" height="36" alt="Java" title="Java">
+  <img src="assets/icons/rust.svg" width="36" height="36" alt="Rust" title="Rust">
+  <img src="assets/icons/tauri.svg" width="36" height="36" alt="Tauri" title="Tauri">
 </p>
 <p align="center">
   <img src="assets/icons/sqlserver.svg" width="36" height="36" alt="SQL Server" title="SQL Server">
   <img src="assets/icons/postgresql.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL">
   <img src="assets/icons/mysql.svg" width="36" height="36" alt="MySQL" title="MySQL">
   <img src="assets/icons/supabase.svg" width="36" height="36" alt="Supabase" title="Supabase">
+  <img src="assets/icons/android.svg" width="36" height="36" alt="Android" title="Android">
   <img src="assets/icons/n8n.svg" width="36" height="36" alt="n8n" title="n8n">
-  <img src="assets/icons/rust.svg" width="36" height="36" alt="Rust" title="Rust">
-  <img src="assets/icons/tauri.svg" width="36" height="36" alt="Tauri" title="Tauri">
+  <img src="assets/icons/ollama.svg" width="36" height="36" alt="Ollama" title="Ollama">
+  <img src="assets/icons/netlify.svg" width="36" height="36" alt="Netlify" title="Netlify">
   <img src="assets/icons/docker.svg" width="36" height="36" alt="Docker" title="Docker">
   <img src="assets/icons/git.svg" width="36" height="36" alt="Git" title="Git">
   <img src="assets/icons/vscode.svg" width="36" height="36" alt="VS Code" title="VS Code">
