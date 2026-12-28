@@ -120,6 +120,14 @@ App de Android que une finanzas personales y un horario diario con temporizador 
 <code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/DeysonLH/vizium-crm-chats"><img src="assets/crm-chats.webp" width="100%" alt="VIZIUM CRM de chats"></a>
+<h3><a href="https://github.com/DeysonLH/vizium-crm-chats">VIZIUM CRM de chats</a></h3>
+Un solo embudo de ventas para los chats de un negocio. Un flujo de n8n responde con IA usando solo la información del negocio, llena la ficha del cliente y llama a una persona cuando no sabe algo.<br><br>
+<code>JavaScript</code> <code>n8n</code> <code>Claude</code> <code>Netlify Functions</code>
+</td>
+</tr>
 </table>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/stats-es-dark.svg"><img src="assets/titles/stats-es-light.svg" alt="Estadísticas de GitHub"></picture></h2>

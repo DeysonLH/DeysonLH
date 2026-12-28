@@ -120,6 +120,14 @@ Android app that joins personal finance and a daily schedule with a focus timer.
 <code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/DeysonLH/vizium-crm-chats"><img src="assets/crm-chats.webp" width="100%" alt="VIZIUM CRM de chats"></a>
+<h3><a href="https://github.com/DeysonLH/vizium-crm-chats">VIZIUM CRM de chats</a></h3>
+One sales funnel for a business's chats. An n8n workflow answers with AI using only the business's own information, fills in the customer's record and calls a person when it doesn't know something.<br><br>
+<code>JavaScript</code> <code>n8n</code> <code>Claude</code> <code>Netlify Functions</code>
+</td>
+</tr>
 </table>
 
 <h2 align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/titles/stats-en-dark.svg"><img src="assets/titles/stats-en-light.svg" alt="GitHub Stats"></picture></h2>
