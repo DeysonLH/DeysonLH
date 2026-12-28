@@ -86,10 +86,24 @@ Plataforma para academias deportivas: alumnos, horarios, asistencia con QR y men
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DeysonLH/voz-local"><img src="assets/voz-local.webp" alt="Voz Local"></a>
+<h3><a href="https://github.com/DeysonLH/voz-local">Voz Local</a></h3>
+Asistente de voz en español para Windows. Todo funciona dentro de una laptop de 8 GB, sin la nube.<br><br>
+<code>C#</code> <code>.NET 10</code> <code>WPF</code> <code>whisper.cpp</code> <code>llama.cpp</code> <code>ONNX</code>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/hotel-os-showcase"><img src="assets/hotel-os.webp" alt="Hotel OS"></a>
 <h3><a href="https://github.com/DeysonLH/hotel-os-showcase">Hotel OS</a></h3>
 Aplicación de Windows para operar un hotel pequeño sin internet: reservas, recepción, limpieza, caja y reportes.<br><br>
 <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DeysonLH/ruta-27"><img src="assets/cumbre-es.webp" alt="Cumbre"></a>
+<h3><a href="https://github.com/DeysonLH/ruta-27">Cumbre</a></h3>
+App de Android que une finanzas personales y un horario diario con temporizador de enfoque. Registra gastos y metas de ahorro, corre el día si empiezas tarde y funciona sin internet. <a href="https://github.com/DeysonLH/ruta-27/raw/descargas/Cumbre.apk">Descargar el APK</a><br><br>
+<code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/taller-basic-showcase"><img src="assets/taller-basic.webp" alt="Taller Basic"></a>
@@ -100,32 +114,16 @@ Aplicación de Windows para operar un hotel pequeño sin internet: reservas, rec
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DeysonLH/voz-local"><img src="assets/voz-local.webp" alt="Voz Local"></a>
-<h3><a href="https://github.com/DeysonLH/voz-local">Voz Local</a></h3>
-Asistente de voz en español para Windows. Todo funciona dentro de una laptop de 8 GB, sin la nube.<br><br>
-<code>C#</code> <code>.NET 10</code> <code>WPF</code> <code>whisper.cpp</code> <code>llama.cpp</code> <code>ONNX</code>
+<a href="https://github.com/DeysonLH/vizium-crm-chats"><img src="assets/crm-chats.webp" alt="VIZIUM CRM de chats"></a>
+<h3><a href="https://github.com/DeysonLH/vizium-crm-chats">VIZIUM CRM de chats</a></h3>
+Un solo embudo de ventas para los chats de un negocio. Un flujo de n8n responde con IA usando solo la información del negocio, llena la ficha del cliente y llama a una persona cuando no sabe algo.<br><br>
+<code>JavaScript</code> <code>n8n</code> <code>Claude</code> <code>Netlify Functions</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/mediturno"><img src="assets/mediturno.webp" alt="MediTurno"></a>
 <h3><a href="https://github.com/DeysonLH/mediturno">MediTurno</a></h3>
 Sistema de escritorio para un consultorio médico: citas, turnos y facturación sobre una base MySQL normalizada.<br><br>
 <code>Java</code> <code>Swing</code> <code>MySQL</code> <code>DAO</code> <code>Streams</code>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/DeysonLH/ruta-27"><img src="assets/cumbre-es.webp" width="100%" alt="Cumbre"></a>
-<h3><a href="https://github.com/DeysonLH/ruta-27">Cumbre</a></h3>
-App de Android que une finanzas personales y un horario diario con temporizador de enfoque. Registra gastos y metas de ahorro, corre el día si empiezas tarde y funciona sin internet. <a href="https://github.com/DeysonLH/ruta-27/raw/descargas/Cumbre.apk">Descargar el APK</a><br><br>
-<code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/DeysonLH/vizium-crm-chats"><img src="assets/crm-chats.webp" width="100%" alt="VIZIUM CRM de chats"></a>
-<h3><a href="https://github.com/DeysonLH/vizium-crm-chats">VIZIUM CRM de chats</a></h3>
-Un solo embudo de ventas para los chats de un negocio. Un flujo de n8n responde con IA usando solo la información del negocio, llena la ficha del cliente y llama a una persona cuando no sabe algo.<br><br>
-<code>JavaScript</code> <code>n8n</code> <code>Claude</code> <code>Netlify Functions</code>
 </td>
 </tr>
 </table>

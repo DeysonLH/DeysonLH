@@ -86,10 +86,24 @@ Multi-tenant platform for sports academies: students, schedules, attendance by Q
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DeysonLH/voz-local"><img src="assets/voz-local.webp" alt="Voz Local"></a>
+<h3><a href="https://github.com/DeysonLH/voz-local">Voz Local</a></h3>
+Spanish voice assistant for Windows. Speech recognition, language model and voice all run on an 8 GB laptop, with no cloud.<br><br>
+<code>C#</code> <code>.NET 10</code> <code>WPF</code> <code>whisper.cpp</code> <code>llama.cpp</code> <code>ONNX</code>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/hotel-os-showcase"><img src="assets/hotel-os.webp" alt="Hotel OS"></a>
 <h3><a href="https://github.com/DeysonLH/hotel-os-showcase">Hotel OS</a></h3>
 Windows app that runs a small hotel with no internet: bookings, front desk, housekeeping, cash register and reports.<br><br>
 <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/DeysonLH/ruta-27"><img src="assets/cumbre.webp" alt="Cumbre"></a>
+<h3><a href="https://github.com/DeysonLH/ruta-27">Cumbre</a></h3>
+Android app that joins personal finance and a daily schedule with a focus timer. It tracks spending and savings goals, moves the day when you start late, and works offline. <a href="https://github.com/DeysonLH/ruta-27/raw/descargas/Cumbre.apk">Download the APK</a><br><br>
+<code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/taller-basic-showcase"><img src="assets/taller-basic.webp" alt="Taller Basic"></a>
@@ -100,32 +114,16 @@ Offline work-order system for car repair shops, with PDF orders, daily closing a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/DeysonLH/voz-local"><img src="assets/voz-local.webp" alt="Voz Local"></a>
-<h3><a href="https://github.com/DeysonLH/voz-local">Voz Local</a></h3>
-Spanish voice assistant for Windows. Speech recognition, language model and voice all run on an 8 GB laptop, with no cloud.<br><br>
-<code>C#</code> <code>.NET 10</code> <code>WPF</code> <code>whisper.cpp</code> <code>llama.cpp</code> <code>ONNX</code>
+<a href="https://github.com/DeysonLH/vizium-crm-chats"><img src="assets/crm-chats.webp" alt="VIZIUM CRM de chats"></a>
+<h3><a href="https://github.com/DeysonLH/vizium-crm-chats">VIZIUM CRM de chats</a></h3>
+One sales funnel for a business's chats. An n8n workflow answers with AI using only the business's own information, fills in the customer's record and calls a person when it doesn't know something.<br><br>
+<code>JavaScript</code> <code>n8n</code> <code>Claude</code> <code>Netlify Functions</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/mediturno"><img src="assets/mediturno.webp" alt="MediTurno"></a>
 <h3><a href="https://github.com/DeysonLH/mediturno">MediTurno</a></h3>
 Desktop system for a medical office, with appointments, shifts and billing on a normalized MySQL database.<br><br>
 <code>Java</code> <code>Swing</code> <code>MySQL</code> <code>DAO</code> <code>Streams</code>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/DeysonLH/ruta-27"><img src="assets/cumbre.webp" width="100%" alt="Cumbre"></a>
-<h3><a href="https://github.com/DeysonLH/ruta-27">Cumbre</a></h3>
-Android app that joins personal finance and a daily schedule with a focus timer. It tracks spending and savings goals, moves the day when you start late, and works offline. <a href="https://github.com/DeysonLH/ruta-27/raw/descargas/Cumbre.apk">Download the APK</a><br><br>
-<code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<a href="https://github.com/DeysonLH/vizium-crm-chats"><img src="assets/crm-chats.webp" width="100%" alt="VIZIUM CRM de chats"></a>
-<h3><a href="https://github.com/DeysonLH/vizium-crm-chats">VIZIUM CRM de chats</a></h3>
-One sales funnel for a business's chats. An n8n workflow answers with AI using only the business's own information, fills in the customer's record and calls a person when it doesn't know something.<br><br>
-<code>JavaScript</code> <code>n8n</code> <code>Claude</code> <code>Netlify Functions</code>
 </td>
 </tr>
 </table>
