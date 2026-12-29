@@ -90,7 +90,7 @@ Voice and text assistant for dental clinics. It books appointments, tracks payme
 <td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/academigo-showcase"><img src="assets/academigo.webp" alt="AcademiGO"></a>
 <h3><a href="https://github.com/DeysonLH/academigo-showcase">AcademiGO</a></h3>
-Multi-tenant platform for sports academies: students, schedules, attendance by QR and monthly fees. Each academy sees only its own data.<br><br>
+Multi-tenant platform for sports academies: students, schedules, attendance by QR and monthly fees. Each academy sees only its own data. <a href="https://academigo-app.netlify.app/">Open the app</a><br><br>
 <code>React</code> <code>TypeScript</code> <code>Supabase</code> <code>Row Level Security</code> <code>PWA</code>
 </td>
 </tr>
