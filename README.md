@@ -72,6 +72,16 @@ I work with AI coding agents and take responsibility for the design, the testing
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DeysonLH/futbol-ml"><img src="assets/futbol-ml.webp" alt="Fútbol ML"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DeysonLH/futbol-ml">Fútbol ML</a></h3>
+Forecasts matches in Europe's top five leagues before kick-off: result, goals, shots, corners, cards and players. The model was tested on 6,009 matches it had never seen, the data refreshes every day, and a play-money bet slip checks the forecasts against real results. <a href="https://futbol-ml.netlify.app">Open the app</a><br><br>
+<code>Python</code> <code>scikit-learn</code> <code>XGBoost</code> <code>PyTorch</code> <code>GitHub Actions</code> <code>PWA</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/vizium-dental-assistant"><img src="assets/dental.webp" alt="VIZIUM Assistant · Dental"></a>
 <h3><a href="https://github.com/DeysonLH/vizium-dental-assistant">VIZIUM Assistant · Dental</a></h3>
 Voice and text assistant for dental clinics. It books appointments, tracks payments and stock, and runs n8n workflows, asking a person to approve sensitive actions.<br><br>

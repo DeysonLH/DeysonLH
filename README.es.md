@@ -72,6 +72,16 @@ Trabajo con agentes de IA y me hago responsable del diseño, las pruebas y el re
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="https://github.com/DeysonLH/futbol-ml"><img src="assets/futbol-ml-es.webp" alt="Fútbol ML"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DeysonLH/futbol-ml">Fútbol ML</a></h3>
+Pronostica partidos de las cinco grandes ligas de Europa antes de que empiecen: resultado, goles, tiros, córners, tarjetas y jugadores. El modelo se probó con 6009 partidos que nunca había visto, los datos se renuevan cada día y un cupón con dinero ficticio compara los pronósticos con los resultados reales. <a href="https://futbol-ml.netlify.app">Abrir la app</a><br><br>
+<code>Python</code> <code>scikit-learn</code> <code>XGBoost</code> <code>PyTorch</code> <code>GitHub Actions</code> <code>PWA</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/vizium-dental-assistant"><img src="assets/dental.webp" alt="VIZIUM Assistant · Dental"></a>
 <h3><a href="https://github.com/DeysonLH/vizium-dental-assistant">VIZIUM Assistant · Dental</a></h3>
 Asistente por voz y texto para clínicas dentales. Agenda citas, controla cobros e inventario y ejecuta flujos de n8n; las acciones sensibles las aprueba una persona.<br><br>
