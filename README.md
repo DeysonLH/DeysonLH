@@ -17,7 +17,9 @@
 
 <img align="right" width="46%" src="assets/pixel-cat.svg" alt="Pixel art cat with a cap and a coffee, writing Hello World in Java">
 
-I'm a Software Engineering student from Lima, Peru. I'm also growing VIZIUM, a software project I've only just started, and learning a lot along the way.
+I'm a junior full stack developer focused on backend, and a Software Engineering student in Lima, Peru. I work with Node.js, TypeScript, React and PostgreSQL, and I automate repetitive tasks with n8n and AI.
+
+I'm looking for my first full stack or backend role, remote or hybrid in Lima. I'm also growing VIZIUM, a software project I've only just started.
 
 Most of what I build starts with an everyday problem: a clinic's schedule, a hotel's front desk, a repair shop's work orders, or my own spending.
 

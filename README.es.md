@@ -17,7 +17,9 @@
 
 <img align="right" width="46%" src="assets/pixel-cat.svg" alt="Gato en pixel art con gorra y un café, escribiendo Hello World en Java">
 
-Estudio Ingeniería de Software en Lima, Perú. También estoy haciendo crecer VIZIUM, un proyecto de software que recién empieza, y aprendo mucho en el camino.
+Soy desarrollador full stack junior con enfoque en backend y estudio Ingeniería de Software en Lima, Perú. Trabajo con Node.js, TypeScript, React y PostgreSQL, y automatizo tareas repetitivas con n8n e IA.
+
+Busco mi primer puesto como full stack o backend junior, remoto o híbrido en Lima. También estoy haciendo crecer VIZIUM, un proyecto de software que recién empieza.
 
 Casi todo lo que hago parte de un problema cotidiano: la agenda de una clínica, la recepción de un hotel, las órdenes de un taller o mis propios gastos.
 
@@ -112,8 +114,8 @@ Aplicación de Windows para operar un hotel pequeño sin internet: reservas, rec
 <td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/ruta-27"><img src="assets/cumbre-es.webp" alt="Cumbre"></a>
 <h3><a href="https://github.com/DeysonLH/ruta-27">Cumbre</a></h3>
-App de Android que une finanzas personales y un horario diario con temporizador de enfoque. Registra gastos y metas de ahorro, corre el día si empiezas tarde y funciona sin internet. <a href="https://github.com/DeysonLH/ruta-27/raw/descargas/Cumbre.apk">Descargar el APK</a><br><br>
-<code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
+App web que une finanzas personales y un horario diario con temporizador de enfoque. Se instala en el celular, corre el día si empiezas tarde y funciona sin internet. <a href="https://cumbre-deyson.netlify.app">Abrir la app</a><br><br>
+<code>React</code> <code>TypeScript</code> <code>PWA</code> <code>Supabase</code> <code>Netlify</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/taller-basic-showcase"><img src="assets/taller-basic.webp" alt="Taller Basic"></a>
