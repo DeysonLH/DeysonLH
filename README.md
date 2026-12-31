@@ -112,8 +112,8 @@ Windows app that runs a small hotel with no internet: bookings, front desk, hous
 <td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/ruta-27"><img src="assets/cumbre.webp" alt="Cumbre"></a>
 <h3><a href="https://github.com/DeysonLH/ruta-27">Cumbre</a></h3>
-Android app that joins personal finance and a daily schedule with a focus timer. It tracks spending and savings goals, moves the day when you start late, and works offline. <a href="https://github.com/DeysonLH/ruta-27/raw/descargas/Cumbre.apk">Download the APK</a><br><br>
-<code>React</code> <code>TypeScript</code> <code>Capacitor</code> <code>Supabase</code> <code>GitHub Actions</code>
+Installable web app that joins personal finance and a daily schedule with a focus timer. It tracks spending and savings goals, moves the day when you start late, and works offline. <a href="https://cumbre-deyson.netlify.app">Open the app</a><br><br>
+<code>React</code> <code>TypeScript</code> <code>PWA</code> <code>Supabase</code> <code>Netlify</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/DeysonLH/taller-basic-showcase"><img src="assets/taller-basic.webp" alt="Taller Basic"></a>
